@@ -1,0 +1,13 @@
+h1 {
+    front-size: 4em;
+    background-color: violet;
+    color: red;
+    border: solid black;
+}
+h2 {
+    color: blue;
+    border: solid grey;
+}
+ol {
+    color: grey
+}
