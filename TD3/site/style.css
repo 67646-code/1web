@@ -5,6 +5,9 @@ h1{
 h2{
     color:teal;
 }
+div{
+    border: solid;
+}
 .important{
     color:red;
 }
