@@ -5,6 +5,13 @@ h1{
 h2{
     color:teal;
 }
+.important{
+    color:red;
+}
+span{
+    color: red;
+    font-size: 20px;
+}
 footer{
     color: grey;
     font-size: 10px;
