@@ -1,0 +1,35 @@
+h1 {
+    color: white;
+    background-color: teal;
+    text-align: center;
+    letter-spacing: 4px;
+}
+
+h2 {
+    color: teal;
+}
+
+.nom_cv{
+text-decoration: underline;
+}
+.barre{
+    text-decoration: line-through;
+}
+div {
+    border: solid;
+}
+
+.important {
+    color: red;
+}
+
+span {
+    color: red;
+    font-size: 20px;
+}
+
+footer {
+    color: grey;
+    font-size: 10px;
+    text-align: right;
+}
