@@ -1,20 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+
 h1 {
     color: white;
     background-color: teal;
     text-align: center;
     letter-spacing: 4px;
+    font-family: "Bungee";
 }
 
 h2 {
     color: teal;
 }
 
-.nom_cv{
-text-decoration: underline;
+.nom_cv {
+    text-decoration: underline;
 }
-.barre{
+
+.barre {
     text-decoration: line-through;
 }
+
 div {
     border: solid;
 }
