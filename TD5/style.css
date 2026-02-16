@@ -15,7 +15,20 @@ body {
     font-size: large;
 }
 
+dt{
+    text-decoration: underline;
+    font-size: large;
+}
+
+.div_notes{
+    margin: 20px;
+}
+
 .notes {
+    text-align: center;
+    margin: 20px;
+    width: 20%;
+    color: grey;
     width: auto;
     background-color: aquamarine;
     font-family: "Bungee";
