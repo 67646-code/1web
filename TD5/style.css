@@ -1,11 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
 
-h1 {
-    color: white;
-    background-color: teal;
-    text-align: center;
-    letter-spacing: 4px;
+body {
+    margin: 0px;
+    margin-top: 0px;
+}
+
+.main_title {
     font-family: "Bungee";
+    background-color: lightseagreen;
+    border: solid;
+    border-width: 1px;
+    text-align: center;
+    color: blueviolet;
+    font-size: large;
+}
+
+.notes {
+    width: auto;
+    background-color: aquamarine;
+    font-family: "Bungee";
+    text-align: center;
 }
 
 h2 {
@@ -19,6 +33,7 @@ h2 {
 .barre {
     text-decoration: line-through;
 }
+
 img {
     height: 200px;
 }
