@@ -19,8 +19,11 @@ h2 {
 .barre {
     text-decoration: line-through;
 }
+img {
+    height: 200px;
+}
 
-div {
+.border {
     border: solid;
 }
 
