@@ -5,5 +5,6 @@ const nb2 = Number(document.getElementById("nb2").value);
 document.getElementById("sum").value = nb1 + nb2;
 document.getElementById("produit").value = nb1 * nb2;
 }
+
 document.getElementById("add").addEventListener("click", compute);
 document.getElementById("mult").addEventListener("click", compute);

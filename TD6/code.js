@@ -1,5 +1,6 @@
 "use strict";
 function go() {
-console.log("Hello");
+const answerTag = document.getElementById("answer");
+answerTag.textContent = "hello";
 }
 document.getElementById("btn-go").addEventListener("click", go);
