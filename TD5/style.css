@@ -67,7 +67,7 @@ p .important {
     color: red;
 }
 
-span .important{
+span.important{
     width: 50%;
     background-size: auto;
     background-color: yellow;
