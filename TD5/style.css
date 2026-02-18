@@ -5,6 +5,14 @@ body {
     margin-top: 0px;
 }
 
+header h1{
+color: white;
+}
+
+ol.li last-child{
+color:red;
+}
+
 .main_title {
     font-family: "Bungee";
     background-color: lightseagreen;
@@ -55,8 +63,14 @@ img {
     border: solid;
 }
 
-.important {
+p .important {
     color: red;
+}
+
+span .important{
+    width: 50%;
+    background-size: auto;
+    background-color: yellow;
 }
 
 span {
