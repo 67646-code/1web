@@ -3,8 +3,6 @@ button {
     background:none; 
     border:none; }
 
-button.button2 { 
-    background: none; 
+button.textbarre { 
     text-decoration: line-through;
-    border: none;
 }
