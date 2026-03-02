@@ -1,4 +1,5 @@
 "use strict";
+let list = [];
 
 function compute() {
     const answerTag = document.getElementById("pair/impair");
@@ -13,9 +14,10 @@ function compute() {
 document.getElementById("add").addEventListener("click", compute);
 
 function count() {
+    list = [];
     const answerTag = document.getElementById("list");
     const nb2 = Number(document.getElementById("nb2").value)
-    const list = new Array()
+
     if (nb2 <= 0) {
         answerTag.textContent = "Erreur, veillez choisir un nombre suppérieur à 1";
     }
@@ -27,4 +29,16 @@ function count() {
     }
 
 }
+
 document.getElementById("count").addEventListener("click", count);
+
+function shuffle() {
+    const answerTag = document.getElementById("shuffleList");
+    for (let i = list.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [list[i], list[j]] = [list[j], list[i]];
+    }
+    answerTag.textContent = list;
+}
+
+document.getElementById("shuffle").addEventListener("click", shuffle);
