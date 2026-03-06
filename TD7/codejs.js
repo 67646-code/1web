@@ -4,7 +4,7 @@ const tab = [1, 2, 3, 4, 7, 8, 9, 10, 23, 24, 31]
 function tri(tableau){
     let listepair = [];
     let listeimpair =[];
-    for (let i=tableau.length-1; i=0;i--){
+    for (let i=tableau.length-1; i>=0;i--){
         if (tableau[i] % 2==0){
             listepair.push(tableau[i]);
             tableau.pop();
@@ -14,7 +14,8 @@ function tri(tableau){
             tableau.pop();
         }
     }
-    return tableau.concat(listepair.toSorted((b,a)=> b - a), listeimpair.toSorted((b,a)=> b - a));
+    listeimpair.reverse();
+    tableau = listeimpair + "," + listepair;
+    return tableau;
 }
-
-console.log(tri(tab));
+console.log(tri(tab))
