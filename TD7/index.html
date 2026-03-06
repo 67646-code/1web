@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="codejs.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <button type="button" id="A">A</button>
+    <button type="button" id="B">B</button>
+    <button type="button" id="C">C</button>
+    <script>
+function button_to_console(event){
+    console.log(event.target.innerText);
+}
+document.getElementById("A").addEventListener("click",button_to_console);
+document.getElementById("B").addEventListener("click",button_to_console);
+document.getElementById("C").addEventListener("click",button_to_console);
+</script>
+</body>
+</html>

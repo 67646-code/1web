@@ -1,5 +1,5 @@
 'use strict'
-const tab = [1, 2, 3, 4, 7, 8, 9, 10, 23, 24, 31]
+/*const tab = [1, 2, 3, 4, 7, 8, 9, 10, 23, 24, 31]
 
 function tri(tableau){
     let listepair = [];
@@ -18,4 +18,9 @@ function tri(tableau){
     tableau = listeimpair + "," + listepair;
     return tableau;
 }
-console.log(tri(tab))
+console.log(tri(tab));
+
+function button_to_console(event){
+    console.log(event.target.innerText);
+}
+document.getElementById("A").addEventListener("click",button_to_console);*/
