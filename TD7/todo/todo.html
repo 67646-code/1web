@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>todoList</title>
     <script defer src="todo.js"></script>
+    <script defer src="showHide.js"></script>
     <link href="todo.css" rel="stylesheet">
 </head>
+
 <body>
     <ul id="myTodoList">
 
@@ -14,6 +17,19 @@
     <input type="text" id="todoInput" />
     <button id="todoTrigger">+</button>
     <br>
-    <button id="cleanTodoList">remove all done elements</button>
+    <button id="cleanTodoList">suppression</button>
+
+    <div class="show-hide">
+        <button id="showHelp">Aide</button>
+        <div class="hide" id="hiddenContent">
+            <ul>
+                <p>Besoin d'un coup de main ? 💡</p>
+                <li>Ajouter : Tape ta tâche et clique sur le bouton + pour l'ajouter à la liste.</li>
+                <li>Terminer : Clique directement sur une tâche pour la barrer.</li>
+                <li>Nettoyer : Utilise le bouton de suppression pour retirer les tâches terminées.</li>
+            </ul>
+        </div>
+    </div>
 </body>
+
 </html>
