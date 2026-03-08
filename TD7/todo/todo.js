@@ -4,12 +4,27 @@
 function add(todo){
     const itemElem = document.createElement("li");
     itemElem.textContent = todo;
+    itemElem.addEventListener("click", function() {
+        this.classList.toggle("done");
+    });
     const listElem = document.getElementById("myTodoList");
     listElem.append(itemElem);
+    document.getElementById("todoInput").value = "" 
 }
 
 function addNew(){
-    const elemId = document.getElementById("todoInput")
-    let userText = elemId.textContent;
+    const userText = document.getElementById("todoInput").value
     return userText;
 }
+
+document.getElementById("todoTrigger").addEventListener('click', function() { 
+    const textToAdd = addNew();
+    add(textToAdd)
+ });
+
+document.getElementById("cleanTodoList").addEventListener('click', function() { 
+    const toClean = document.querySelectorAll(".done");
+    for (const elementToClean of toClean){
+        elementToClean.remove();
+    }
+ });
