@@ -9,6 +9,7 @@ if (savedData) {
 }
 
 function add(todo) {
+    if (!todo) return; 
     const itemElem = document.createElement("li");
     itemElem.textContent = todo;
     itemElem.addEventListener("click", function () {
@@ -20,8 +21,7 @@ function add(todo) {
 }
 
 function addNew() {
-    const userText = document.getElementById("todoInput").value
-    return userText;
+    return document.getElementById("todoInput").value;
 }
 
 document.getElementById("todoTrigger").addEventListener('click', function () {
