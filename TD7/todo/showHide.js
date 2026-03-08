@@ -12,6 +12,7 @@ document.getElementById("hideHelp").addEventListener('click', function(){
     document.getElementById("hiddenContent").classList.toggle("hide");
 })*/
 
+
 document.getElementById("showHelp").addEventListener('click', function () {
     document.getElementById("hiddenContent").classList.toggle("hide");
     this.innerText === "Aide" ? this.innerText = "Cacher"
