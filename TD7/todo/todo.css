@@ -11,6 +11,7 @@
 }
 
 #todoApp{
+<<<<<<< HEAD
     max-width: 400px;
     margin: 20px auto;
     padding: 20px;
@@ -23,4 +24,13 @@ input{
     width:50%;
     border: 1px solid lightpink;
     border-radius: 15px;
+=======
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+    justify-content: center;
+    background-color: bisque;
+    padding: 10%;
+    border-radius: 10px;
+>>>>>>> 1dd50a4b6143b36b8f19dbd697a85fcecf21d1e5
 }
