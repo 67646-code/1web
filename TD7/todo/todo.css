@@ -9,3 +9,18 @@
 .hide {
     display: none;
 }
+
+#todoApp{
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: lightblue;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px darkgray;
+}
+
+input{
+    width:50%;
+    border: 1px solid lightpink;
+    border-radius: 15px;
+}
